@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Enfield | Pure Motorcycling</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #b38b00; /* Gold accent */
+        }
+
+        header h1 {
+            margin: 0;
+            color: #fff;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        /* Bike Grid Section */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .bike-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .bike-card {
+            background-color: #262626;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            border: 1px solid #333;
+        }
+
+        .bike-card:hover {
+            transform: translateY(-10px);
+            border-color: #b38b00;
+        }
+
+        .bike-image {
+            width: 100%;
+            height: 200px;
+            background-color: #333;
+            object-fit: cover;
+        }
+
+        .bike-info {
+            padding: 20px;
+        }
+
+        .bike-info h2 {
+            margin: 0 0 10px 0;
+            color: #b38b00;
+        }
+
+        .bike-info p {
+            font-size: 0.9em;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Royal Enfield</h1>
+    <p>Made Like a Gun, Goes Like a Bullet</p>
+</header>
+
+<div class="container">
+    <div class="bike-grid">
+        
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1620311210425-467c67425279?auto=format&fit=crop&q=80&w=800" alt="Classic 350" class="bike-image">
+            <div class="bike-info">
+                <h2>Classic 350</h2>
+                <p>The timeless icon. Inspired by the post-war G2 model, this bike remains the backbone of the Royal Enfield legacy with its signature "thump".</p>
+            </div>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1622185135505-2d795003994a?auto=format&fit=crop&q=80&w=800" alt="Himalayan" class="bike-image">
+            <div class="bike-info">
+                <h2>Himalayan 450</h2>
+                <p>Built for all roads and no roads. The adventure tourer designed to take on the toughest terrains with its long-travel suspension.</p>
+            </div>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1558981403-c5f91cbba527?auto=format&fit=crop&q=80&w=800" alt="Continental GT" class="bike-image">
+            <div class="bike-info">
+                <h2>Continental GT 650</h2>
+                <p>A quintessential cafe racer. Features a parallel-twin engine and a sporty riding posture for those who love high-speed aesthetics.</p>
+            </div>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&q=80&w=800" alt="Meteor 350" class="bike-image">
+            <div class="bike-info">
+                <h2>Meteor 350</h2>
+                <p>Cruising at its finest. The Meteor represents the eternal essence of riding, the spirit of the cruise, with easy ergonomics.</p>
+            </div>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1635073908681-3f6634710186?auto=format&fit=crop&q=80&w=800" alt="Interceptor 650" class="bike-image">
+            <div class="bike-info">
+                <h2>Interceptor 650</h2>
+                <p>The modern classic roadster. Inspired by the iconic 60's Interceptor, it offers a perfect balance of style and performance.</p>
+            </div>
+        </div>
+
+        <div class="bike-card">
+            <img src="https://images.unsplash.com/photo-1662546414332-6c39f0951660?auto=format&fit=crop&q=80&w=800" alt="Hunter 350" class="bike-image">
+            <div class="bike-info">
+                <h2>Hunter 350</h2>
+                <p>A shot of motorcycling. Compact, agile, and stylish—designed for the urban jungle and younger riders.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Fan Tribute Site | Not affiliated with Royal Enfield Ltd.</p>
+</footer>
+
+</body>
+</html>
